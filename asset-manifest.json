@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/roboapp/static/css/main.74417403.css",
+    "main.js": "/roboapp/static/js/main.3a115013.js",
+    "static/js/453.ecc23697.chunk.js": "/roboapp/static/js/453.ecc23697.chunk.js",
+    "static/media/SEGA.woff": "/roboapp/static/media/SEGA.f66049a586763d89cc3f.woff",
+    "index.html": "/roboapp/index.html",
+    "main.74417403.css.map": "/roboapp/static/css/main.74417403.css.map",
+    "main.3a115013.js.map": "/roboapp/static/js/main.3a115013.js.map",
+    "453.ecc23697.chunk.js.map": "/roboapp/static/js/453.ecc23697.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74417403.css",
+    "static/js/main.3a115013.js"
+  ]
+}
